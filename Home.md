@@ -5,4 +5,4 @@ L'objectiu de la pràctica és...
 
 (explicar objectiu)
 
-(afegir imatges, etc)
+![](https://pbs.twimg.com/profile_images/928646963356225536/m3oDbgMf_400x400.jpg)
