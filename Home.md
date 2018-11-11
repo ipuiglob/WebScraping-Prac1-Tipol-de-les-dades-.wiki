@@ -1,7 +1,7 @@
 # **WebScraping - Practica 1**
 ## (Tipologia i cicle de vida de les dades)
 
-Autor: Ivan Puig (ipuiglob@uoc.edu
+Autor: Ivan Puig (ipuiglob@uoc.edu)
 
 
 L'objectiu de la pràctica és recollir de forma automatitzada la informació referent a la previsió meteorològica dels propers dies als Estats Units per al seu posterior ús en activitats d'operació i manteniment dels parc eòlics d'una companyia X.
